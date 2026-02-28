@@ -4,6 +4,7 @@ Resource          ../../resources/keywords.robot
 Resource          ../../resources/pages.robot
 
 *** Test Cases ***
+
 Login Test Template
     [Documentation]    Placeholder for login test
     [Tags]    auth

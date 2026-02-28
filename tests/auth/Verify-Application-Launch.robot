@@ -12,6 +12,7 @@ Documentation     Authentication Tests for MoRent Application
 ...               Application: MoRent Car Rental Platform
 ...               URL: https://morent-car.archisacademy.com/
 
+
 Library           SeleniumLibrary
 Library           OperatingSystem
 Resource          ../../resources/keywords.robot
